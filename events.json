@@ -2300,7 +2300,9 @@
     "status": "approved",
     "added": "2026-09-30",
     "submitted": "2026-09-30",
-    "tally_id": "aOgovjE"
+    "tally_id": "aOgovjE",
+    "time": "17:00",
+    "enriched": true
   },
   {
     "name": "Hospital Innovation Summit & Demo Day",
