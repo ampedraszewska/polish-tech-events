@@ -628,7 +628,6 @@
     ],
     "language": "EN",
     "end_date": "2026-04-26",
-    "time": "",
     "city": "Wrocław",
     "venue": "Strefa Kultury Studenckiej, Politechnika Wrocławska",
     "description_pl": "Polska edycja 11. CASSINI Hackathonu pod hasłem EU Space for Water: trzy dni pracy nad rozwiązaniami dla deficytu wody, zanieczyszczeń i monitoringu powodzi na danych Copernicus, Galileo i EGNOS na Politechnice Wrocławskiej. Wstęp bezpłatny, od 18 lat, zespoły 3-8 osób.",
@@ -5162,5 +5161,23 @@
     "added": "2026-10-18",
     "submitted": "2026-10-18",
     "tally_id": "LDjEVoz"
+  },
+  {
+    "name": "Warsaw.AI - Episode 33",
+    "date": "",
+    "status": "pending",
+    "added": "2026-12-30",
+    "submitted": "2026-12-30",
+    "url": "https://warsaw.ai",
+    "organizer": "Fundacja Quantum AI",
+    "price": "Paid",
+    "tags": [
+      "Meetup"
+    ],
+    "audience": "Researchers, Developers, Students, Corporate",
+    "enriched": true,
+    "language": "EN",
+    "description": "⚠ Date not provided in submission — please complete before approving.",
+    "tally_id": "G6v6MVz"
   }
 ]
